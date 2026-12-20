@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSync | AI Career Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            SkillSync
+        </div>
+
+        <p class="menu-title">MENU</p>
+
+       <nav>
+        <a href="#welcome" class="nav-link active">⌂ Dashboard</a>
+        <a href="#analyzer" class="nav-link">▤ Resume Analyzer</a>
+        <a href="#skill-gap" class="nav-link">✧ Skill Gap</a>
+        <a href="#roadmap" class="nav-link">◎ Learning Roadmap</a>
+        <a href="#reports" class="nav-link">▣ My Reports</a>
+       </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#settings" class="nav-link">⚙ Settings</a>
+            <p>SkillSync © 2026</p>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Welcome Section -->
+        <section id="welcome" class="welcome-section">
+
+            <div class="topbar">
+                <div>
+                    <p class="small-text">YOUR PERSONAL CAREER ASSISTANT</p>
+                    <h2>Welcome to SkillSync ✨</h2>
+                </div>
+                <div class="profile">S</div>
+            </div>
+
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="hero-tag">AI POWERED CAREER PLATFORM</span>
+
+                    <h1>Build Your Skills.<br>
+                        Shape Your <span>Future.</span>
+                    </h1>
+
+                    <p>
+                        Discover your strengths, analyze your resume,
+                        identify skill gaps and get a personalized
+                        learning roadmap with AI.
+                    </p>
+
+                    <a href="#analyzer" class="primary-link">
+                        Get Started →
+                    </a>
+                </div>
+
+                <div class="hero-art">
+                    <div class="art-circle">✦</div>
+                    <div class="art-card">
+                        <span>✧</span>
+                        <h3>Your Career</h3>
+                        <p>Growth starts here!</p>
+                    </div>
+                    <div class="floating-icon">📄</div>
+                    <div class="floating-star">✦</div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Resume Analyzer -->
+        <section id="analyzer" class="analyzer-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-text">START YOUR JOURNEY</p>
+                    <h2>AI Resume Analyzer</h2>
+                    <p>Upload your resume and discover your career potential.</p>
+                </div>
+                <span class="section-icon">✧</span>
+            </div>
+
+            <div class="analyzer-card">
+
+                <h3>Let's Analyze Your Resume</h3>
+
+                <p>Upload your resume and select your target job role.</p>
+
+                <label for="resume">Upload Your Resume (TXT)</label>
+                <input type="file" id="resume" accept=".txt,.pdf">
+
+                <label for="jobRole">Choose Your Target Job Role</label>
+
+                <select id="jobRole">
+                    <option value="">Select a job role</option>
+                    <option value="Java Developer">Java Developer</option>
+                    <option value="Web Developer">Web Developer</option>
+                    <option value="Software Engineer">Software Engineer</option>
+                    <option value="Data Analyst">Data Analyst</option>
+                    <option value="Electrical Engineer">Electrical Engineer</option>
+                </select>
+
+                <button id="analyzeBtn">
+                    ✨ Analyze My Resume
+                </button>
+
+                <p id="status">Your resume analysis will appear below.</p>
+
+                <div id="result"></div>
+
+            </div>
+
+        </section>
+<!-- Skill Gap Analysis -->
+<section id="skill-gap" class="features-section">
+
+    <div class="section-heading">
+        <div>
+            <p class="small-text">KNOW YOUR STRENGTHS</p>
+            <h2>Skill Gap Analysis ✨</h2>
+            <p>Identify the skills you need to improve for your dream job.</p>
+        </div>
+    </div>
+
+    <div class="analyzer-card">
+        <h3>Discover Your Skill Gaps</h3>
+        <p>
+            Compare your current skills with the skills required
+            for your target career.
+        </p>
+
+        <label for="currentSkills">Your Current Skills</label>
+        <textarea id="currentSkills"
+            placeholder="Example: Java, HTML, CSS, SQL"></textarea>
+
+        <label for="targetSkillRole">Target Job Role</label>
+        <select id="targetSkillRole">
+            <option value="">Select your target role</option>
+            <option>Java Developer</option>
+            <option>Web Developer</option>
+            <option>Software Engineer</option>
+            <option>Data Analyst</option>
+            <option>Electrical Engineer</option>
+        </select>
+
+        <button id="skillGapBtn">Analyze My Skills ✨</button>
+
+        <p id="skillGapStatus"></p>
+        <div id="skillGapResult"></div>
+    </div>
+
+</section>
+<!-- Learning Roadmap Section -->
+<section id="roadmap" class="features-section">
+
+    <div class="section-heading">
+        <div>
+            <p class="small-text">PLAN YOUR FUTURE</p>
+            <h2>Learning Roadmap 🚀</h2>
+            <p>Follow a step-by-step path to achieve your career goals.</p>
+        </div>
+    </div>
+
+    <div class="analyzer-card">
+        <h3>Your Personalized Learning Path</h3>
+        <p>Select your target role to explore the skills you need to learn.</p>
+
+        <label for="roadmapRole">Choose Your Career Goal</label>
+
+        <select id="roadmapRole">
+            <option value="">Select a job role</option>
+            <option>Java Developer</option>
+            <option>Web Developer</option>
+            <option>Software Engineer</option>
+            <option>Data Analyst</option>
+            <option>Electrical Engineer</option>
+        </select>
+
+        <button id="roadmapBtn">Generate Roadmap ✨</button>
+
+        <div id="roadmapResult"></div>
+    </div>
+
+</section>
+<!-- My Reports Section -->
+<section id="reports" class="features-section">
+
+    <div class="section-heading">
+        <div>
+            <p class="small-text">TRACK YOUR PROGRESS</p>
+            <h2>My Reports 📊</h2>
+            <p>View your resume analysis and career progress.</p>
+        </div>
+    </div>
+
+    <div class="analyzer-card">
+        <h3>Your Analysis Reports</h3>
+        <p>Your previous AI analysis reports will appear here.</p>
+
+        <div id="reportsList">
+            <p>No reports available yet. Analyze your resume to get started!</p>
+        </div>
+    </div>
+
+</section>
+        <!-- Further Features -->
+        <section id="features" class="features-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-text">EXPLORE MORE</p>
+                    <h2>Your Career Tools</h2>
+                    <p>More features to support your career growth.</p>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon pink">✧</div>
+                    <h3>Skill Gap Analysis</h3>
+                    <p>Discover the skills you need to improve for your target role.</p>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon purple">◎</div>
+                    <h3>Learning Roadmap</h3>
+                    <p>Get a structured learning path for your career goals.</p>
+                    <span>Coming Soon</span>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon blue">▣</div>
+                    <h3>My Reports</h3>
+                    <p>Access and review your previous resume analysis reports.</p>
+                    <span>Coming Soon</span>
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- Settings Section -->
+<section id="settings" class="features-section">
+
+    <div class="section-heading">
+        <div>
+            <p class="small-text">PERSONALIZATION</p>
+            <h2>Settings ⚙</h2>
+            <p>Customize your SkillSync experience.</p>
+        </div>
+    </div>
+
+    <div class="analyzer-card settings-card">
+
+        <!-- Profile Settings -->
+        <div class="settings-item">
+            <h3>👤 Profile Settings</h3>
+            <p>Customize your display name.</p>
+
+            <label for="profileName">Display Name</label>
+            <input type="text" id="profileName"
+                placeholder="Enter your name">
+
+            <button id="saveProfileBtn">Save Profile</button>
+        </div>
+
+        <hr>
+
+        <!-- Career Preferences -->
+        <div class="settings-item">
+            <h3>🎯 Career Preferences</h3>
+            <p>Select your preferred career role.</p>
+
+            <label for="preferredRole">Preferred Job Role</label>
+            <select id="preferredRole">
+                <option value="">Select a job role</option>
+                <option>Java Developer</option>
+                <option>Web Developer</option>
+                <option>Software Engineer</option>
+                <option>Data Analyst</option>
+                <option>Electrical Engineer</option>
+            </select>
+
+            <button id="savePreferenceBtn">Save Preference</button>
+        </div>
+
+        <hr>
+
+        
+<!-- Appearance -->
+<div class="settings-item">
+    <h3>🎨 Appearance</h3>
+    <p>Choose your preferred dashboard theme.</p>
+
+    <label for="themeSelect">Dashboard Theme</label>
+    <select id="themeSelect">
+        <option value="light">Light Theme</option>
+        <option value="dark">Dark Theme</option>
+    </select>
+
+    <button id="saveThemeBtn">Apply Theme</button>
+</div>
+
+        <hr>
+
+        <!-- Data Management -->
+        <div class="settings-item">
+            <h3>🗂 Data Management</h3>
+            <p>Manage your saved analysis reports.</p>
+
+            <button id="clearReportsBtn" class="danger-btn">
+                Clear All Reports
+            </button>
+        </div>
+
+        <hr>
+
+        <!-- About -->
+        <div class="settings-item">
+            <h3>✨ About SkillSync</h3>
+            <p>
+                SkillSync is a career guidance dashboard that helps
+                users analyze resumes, identify skill gaps and
+                explore learning roadmaps.
+            </p>
+            <p><strong>Version:</strong> 1.0.0</p>
+        </div>
+
+    </div>
+
+</section>
+
+        <footer>
+            Made with ✨ by SkillSync | AI Career Assistant
+        </footer>
+
+    </main>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
